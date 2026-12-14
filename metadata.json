@@ -1,0 +1,6 @@
+{
+  "name": "GAMEVERSE",
+  "description": "An interactive dark-neon gaming portal featuring eight playable arcade, strategy, racing, and puzzle games with live scoring, synthesized audio, and local high-score tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
